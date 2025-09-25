@@ -1,0 +1,53 @@
+
+body, html {
+            height: 100%;
+            line-height: 1.8;
+            font-family: "Raleway", sans-serif;
+}
+
+
+.bg-header{
+    background: linear-gradient(rgba(10, 10, 10, 0.7), rgba(0,0,0,0.7)), url("https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZmxldXJ8ZW58MHx8MHx8fDA%3D") center/cover no-repeat;
+    position: relative;  min-height: 100vh;
+}
+
+ .about-icon {
+            color: #8bc34a !important; /* Soft green */
+            background: #fff;
+            border-radius: 50%;
+            padding: 18px;
+            box-shadow: 0 2px 8px rgba(140,195,74,0.08);
+            transition: background 0.2s, color 0.2s;
+        }
+
+.about-icon:hover {
+            background: #8bc34a;
+            color: #fff !important;}
+
+.card {
+  height: 480px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+
+.card-body {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-title {
+  height: 30px; /* Hauteur fixe pour le titre */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card-text {
+  flex-grow: 1; /* Permet à la description de prendre l'espace restant */
+}
